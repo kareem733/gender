@@ -1,0 +1,7 @@
+data_dir: data/gender_data
+model_path: models/gender_cnn_model.keras
+image_size: [64, 64]
+batch_size: 32
+epochs: 23
+patience: 5
+threshold: 0.5
