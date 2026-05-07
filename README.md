@@ -89,7 +89,3 @@ The model is intentionally compact:
 - early stopping on validation loss
 
 This keeps the project approachable while still demonstrating a complete machine learning workflow: data preparation, preprocessing, model training, evaluation, saving, and inference.
-
-## GitHub Notes
-
-Large datasets and trained model files are intentionally ignored by Git. Keep source code in the repository and store data/model artifacts separately, or publish them through a release, cloud bucket, or model registry when needed.
