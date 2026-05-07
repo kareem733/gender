@@ -1,8 +1,6 @@
 # Gender Detection CNN
-
 Minimal TensorFlow project for binary gender classification from face images. The code started as a Colab experiment and has been reorganized into a small repository that is easier to read, run, and publish.
 
-> Note: gender labels in image datasets are usually simplified and may not represent identity accurately. Use this project as a computer vision learning exercise, not as a decision system for high-stakes or sensitive use cases.
 
 ## Project Structure
 
